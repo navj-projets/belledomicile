@@ -4,7 +4,6 @@ const C={
  nom:"BelleDomicile",                       // à remplacer par le nom que tu choisis
  adminEmail:"navjboutique@gmail.com",       // SEUL cet e-mail peut entrer dans l'espace administrateur
  tel:"+2250564939858",                      // ton WhatsApp, affiché dans l'aide
- /* À REMPLIR avec la configuration de ton NOUVEAU projet Firebase */
  firebase:{apiKey:"AIzaSyBv4LoGJi0Z4iecQaa4-hiOld00H6zDqno",authDomain:"belledomicile-2f365.firebaseapp.com",projectId:"belledomicile-2f365",storageBucket:"belledomicile-2f365.firebasestorage.app",messagingSenderId:"977482708550",appId:"1:977482708550:web:2edf96435fe20645357c47"},
  communes:["Treichville","Koumassi","Port-Bouët","Abobo"],
  services:["Tresses et nattes","Tissage et pose de perruque","Coiffure de fête (mariage, baptême)","Coiffure enfant","Maquillage","Manucure et pédicure","Soins du visage","Barbier (hommes)"],
@@ -12,7 +11,6 @@ const C={
  jours:["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"],
  fins:["13:00","14:00","15:00","16:00","17:00"]
 };
-
 /* ============ OUTILS ============ */
 const $=s=>document.querySelector(s);
 const g=x=>$('#'+x)?$('#'+x).value.trim():'';
